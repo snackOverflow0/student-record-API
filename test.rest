@@ -1,0 +1,30 @@
+### CREATE student
+POST http://localhost:3000/student/
+Content-Type: application/json
+
+{
+  "name": "Christopher G. Castelo",
+  "gradeLevel": "2",
+  "section": "D",
+  "course": "BS Information Technology"
+}
+
+### GET ALL students
+GET http://localhost:3000/student/
+
+### GET student by id
+GET http://localhost:3000/student/1
+
+### UPDATE student
+PUT http://localhost:3000/student/1
+Content-Type: application/json
+
+{
+  "name": "Christopher G. Castelo",
+  "gradeLevel": "2",
+  "section": "D",
+  "course": "BS Information Technology"
+}
+
+### DELETE student
+DELETE http://localhost:3000/student/1
